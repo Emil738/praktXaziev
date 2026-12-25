@@ -70,7 +70,7 @@ ImportSource/
 
 Настольное приложение для управления каталогом товаров и заказами.
 
-**Технологии:** C#, Windows Forms, .NET 8, SQLite, xUnit.
+**Технологии:** C#, Windows Forms, .NET 8, SQL.
 
 ### Функционал
 
@@ -104,7 +104,7 @@ dotnet run --project .\FlowerShop.Desktop\FlowerShop.Desktop.csproj
 dotnet test .\FlowerShop.Tests\FlowerShop.Tests.csproj
 ```
 
-При первом запуске автоматически создаётся SQLite-база данных `Data/flowers.db`, папка `Images` и демонстрационные записи.
+При первом запуске автоматически создаётся SQL-база данных `Data/flowers.db`, папка `Images` и демонстрационные записи.
 
 ### Тестовые учётные записи
 
